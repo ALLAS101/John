@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:47:14.534849Z",
+  "generatedAt": "2026-12-16T00:49:49.976406Z",
   "verses": [
     {
       "index": 0,
@@ -2198,6 +2198,363 @@
       "translation": "King James Version",
       "sha256": "8d352bf8dd04b7e147838324cf95c44d432f39d79fef674046a6790081c52b4f",
       "file": "verse-313.mp3"
+    },
+    {
+      "index": 314,
+      "reference": "Micah 7:7",
+      "translation": "King James Version",
+      "sha256": "63eebd31e1fcb8b679241a4ac685459b95d3b9a89dffb369b9aff941254b3b20",
+      "file": "verse-314.mp3"
+    },
+    {
+      "index": 315,
+      "reference": "Revelation 22:13",
+      "translation": "King James Version",
+      "sha256": "f7f48aaea345e8c431611ed12a9776e6a769180a167bc0623aa9f263aa5e136e",
+      "file": "verse-315.mp3"
+    },
+    {
+      "index": 316,
+      "reference": "2 Chronicles 7:14",
+      "translation": "King James Version",
+      "sha256": "1d84845a38d0cdb9256d5b7c91d89752b4865b6fef825268ae6d0f71cee3fabe",
+      "file": "verse-316.mp3"
+    },
+    {
+      "index": 317,
+      "reference": "John 14:6",
+      "translation": "King James Version",
+      "sha256": "4d4d8993cac08413f400e354070bc737bd7f1ad72a1cbfa78992e0b3da599a99",
+      "file": "verse-317.mp3"
+    },
+    {
+      "index": 318,
+      "reference": "Psalm 34:8",
+      "translation": "King James Version",
+      "sha256": "b032efae8caf9fa56688dd0bba7c610a899ddb23c2876f83b1d8e3435b7bc7c9",
+      "file": "verse-318.mp3"
+    },
+    {
+      "index": 319,
+      "reference": "1 John 3:18",
+      "translation": "King James Version",
+      "sha256": "89dc88fbb01d73e8f3651309f1e6b9f37f56e1de468191e4691719cc424a3b97",
+      "file": "verse-319.mp3"
+    },
+    {
+      "index": 320,
+      "reference": "Philippians 3:13-14",
+      "translation": "King James Version",
+      "sha256": "09a683971048d15d80cf1294340bfd63e5f268a2b7a40f19dbb673b7da4aa707",
+      "file": "verse-320.mp3"
+    },
+    {
+      "index": 321,
+      "reference": "Deuteronomy 31:6",
+      "translation": "King James Version",
+      "sha256": "cb2f5dcf9949c1387d6f01f8d80d85951bc9de86031cef816979ee108162025a",
+      "file": "verse-321.mp3"
+    },
+    {
+      "index": 322,
+      "reference": "Jeremiah 1:5",
+      "translation": "King James Version",
+      "sha256": "313908b8c634959af6b2af96e6e83d5eb8d9f1ee79f05e10c9d1cb0ec1bce064",
+      "file": "verse-322.mp3"
+    },
+    {
+      "index": 323,
+      "reference": "Luke 2:10",
+      "translation": "King James Version",
+      "sha256": "987cbb1f18155dcaedb2a33d7feb12493f05e12e2b6069fb89d9fdc72ccad6d4",
+      "file": "verse-323.mp3"
+    },
+    {
+      "index": 324,
+      "reference": "John 1:1",
+      "translation": "King James Version",
+      "sha256": "f297b4fc8af240c7719042e7f1b512eb7c4f76f5748116b560dae8a0654798bb",
+      "file": "verse-324.mp3"
+    },
+    {
+      "index": 325,
+      "reference": "Job 33:4",
+      "translation": "King James Version",
+      "sha256": "579bf34a9d695d85783b5afc71a0d1b8aa90080664f702047b0ec57cd4e2b63a",
+      "file": "verse-325.mp3"
+    },
+    {
+      "index": 326,
+      "reference": "John 14:27",
+      "translation": "King James Version",
+      "sha256": "d3d3baf4f4e94aa6681c24fc0b90a2311acd2bce3b64f471302898b23861a248",
+      "file": "verse-326.mp3"
+    },
+    {
+      "index": 327,
+      "reference": "Acts 2:42",
+      "translation": "King James Version",
+      "sha256": "160d1588740df162531f7755a0fe9d0399b18f9ae10ec560568e219aee085b3a",
+      "file": "verse-327.mp3"
+    },
+    {
+      "index": 328,
+      "reference": "1 John 1:9",
+      "translation": "King James Version",
+      "sha256": "4e144b92b3b7747dd80d7268156a734fbc95cfd718036ae1c81e5d5197bbbdf2",
+      "file": "verse-328.mp3"
+    },
+    {
+      "index": 329,
+      "reference": "Mark 10:45",
+      "translation": "King James Version",
+      "sha256": "08132bd83de51d3d45220adaa8fb6cf6f1d79fb6674fd5f2fd94f331504b813e",
+      "file": "verse-329.mp3"
+    },
+    {
+      "index": 330,
+      "reference": "Proverbs 31:30",
+      "translation": "King James Version",
+      "sha256": "4f07379a497a671616409f3b0723a469e8d197eb8b26f09f52724332e3a81a5d",
+      "file": "verse-330.mp3"
+    },
+    {
+      "index": 331,
+      "reference": "Psalm 107:1",
+      "translation": "King James Version",
+      "sha256": "2d693a6a00defd194123f36871c9f7957b7520c34e01f8a34bea32c2ed94cb5c",
+      "file": "verse-331.mp3"
+    },
+    {
+      "index": 332,
+      "reference": "Jeremiah 33:3",
+      "translation": "King James Version",
+      "sha256": "9167abb15002720694913957d0d8334a4ed63ef41e641ca1130dfb4870fc01a1",
+      "file": "verse-332.mp3"
+    },
+    {
+      "index": 333,
+      "reference": "Mark 12:30-31",
+      "translation": "King James Version",
+      "sha256": "72a7fc05f7f55ab020b06a0f1c0e6f150a439691878d84685c13c4719cfa2af7",
+      "file": "verse-333.mp3"
+    },
+    {
+      "index": 334,
+      "reference": "Romans 15:4",
+      "translation": "King James Version",
+      "sha256": "1e0237655a869e8605185717c418e02757ef79d49054d7f5b12ed2ad582d87bc",
+      "file": "verse-334.mp3"
+    },
+    {
+      "index": 335,
+      "reference": "Psalm 116:1-2",
+      "translation": "King James Version",
+      "sha256": "bf63fd13e45c49a5ac0c31cae2e6f5a6b82fad90f94c8b537c7637ba3e03e212",
+      "file": "verse-335.mp3"
+    },
+    {
+      "index": 336,
+      "reference": "Genesis 8:22",
+      "translation": "King James Version",
+      "sha256": "76ecbbed4489c5d3400749bea68f9a5d7f366845a94b00e5468c18593b68e260",
+      "file": "verse-336.mp3"
+    },
+    {
+      "index": 337,
+      "reference": "Daniel 12:3",
+      "translation": "King James Version",
+      "sha256": "d631ee05fafc2536c5bf2c9ba2abb958b728727acfbc3419af50a34a728ef03c",
+      "file": "verse-337.mp3"
+    },
+    {
+      "index": 338,
+      "reference": "Proverbs 22:6",
+      "translation": "King James Version",
+      "sha256": "6c9fd3d22142cf398ba774d415eeec3265733cf10bab17d016f96ab0fc9f5da6",
+      "file": "verse-338.mp3"
+    },
+    {
+      "index": 339,
+      "reference": "Ephesians 3:20",
+      "translation": "King James Version",
+      "sha256": "8b835391f8250bb3e31e20120b0b670b10cb039b4c002879fe7f6c00241bb8c6",
+      "file": "verse-339.mp3"
+    },
+    {
+      "index": 340,
+      "reference": "Ecclesiastes 3:11",
+      "translation": "King James Version",
+      "sha256": "f2b17ac4b58fdab4634c754a9a6e569bbb5b134dd99f2441ed173b1179c1f6a1",
+      "file": "verse-340.mp3"
+    },
+    {
+      "index": 341,
+      "reference": "1 Corinthians 3:16",
+      "translation": "King James Version",
+      "sha256": "a7f45dc236b7e9e13d6eed3e988880cee1b9af31710cef2e9527c906cc4e4de6",
+      "file": "verse-341.mp3"
+    },
+    {
+      "index": 342,
+      "reference": "Ephesians 2:8-9",
+      "translation": "King James Version",
+      "sha256": "0632ca34ecfbdcf4ff09e7da5f3a47e96c24f67618b1a0aa543fe58ac3caa162",
+      "file": "verse-342.mp3"
+    },
+    {
+      "index": 343,
+      "reference": "Proverbs 16:24",
+      "translation": "King James Version",
+      "sha256": "17ecc057ca955cf8b14a724fdfa7bd18c7885d83f44b1b79fabc9e0b700c330d",
+      "file": "verse-343.mp3"
+    },
+    {
+      "index": 344,
+      "reference": "2 Samuel 7:28",
+      "translation": "King James Version",
+      "sha256": "6b53ca25d00e979b9c098656569471d03f768e51c31d7b45f65467e6f9e1e1fd",
+      "file": "verse-344.mp3"
+    },
+    {
+      "index": 345,
+      "reference": "Exodus 34:6",
+      "translation": "King James Version",
+      "sha256": "9a8ee73535906fb031ff104018940998197abb3abbf80d78622d80b3771de380",
+      "file": "verse-345.mp3"
+    },
+    {
+      "index": 346,
+      "reference": "Lamentations 3:25-26",
+      "translation": "King James Version",
+      "sha256": "b49bfb9a64b5521aef3af7053e7399378bd8c16173a77c5fbac32bf194c6a0c6",
+      "file": "verse-346.mp3"
+    },
+    {
+      "index": 347,
+      "reference": "Hebrews 13:5",
+      "translation": "King James Version",
+      "sha256": "1210f724603cee0a4af9df0641376f16d187b59d8adcbfa12ec44be0e59fee00",
+      "file": "verse-347.mp3"
+    },
+    {
+      "index": 348,
+      "reference": "Song of Solomon 4:7",
+      "translation": "King James Version",
+      "sha256": "7d4ec067177d234d09069da1f3c5587562db5eb8178225370d0d0137a07435a8",
+      "file": "verse-348.mp3"
+    },
+    {
+      "index": 349,
+      "reference": "Ecclesiastes 3:1",
+      "translation": "King James Version",
+      "sha256": "31d95a60a2e1348ea0885ab05075222f198d6c3e426d07ce740170349c77abee",
+      "file": "verse-349.mp3"
+    },
+    {
+      "index": 350,
+      "reference": "Job 1:21",
+      "translation": "King James Version",
+      "sha256": "62f7d81c2bc36e1d01e11a19a6461629b402c0fae01bc899a72667e2dc356abf",
+      "file": "verse-350.mp3"
+    },
+    {
+      "index": 351,
+      "reference": "Leviticus 26:12",
+      "translation": "King James Version",
+      "sha256": "ca88f4823b5033dd8291dd67b48a88a5db0dea2b4bd725b7ad9002f3770c84a0",
+      "file": "verse-351.mp3"
+    },
+    {
+      "index": 352,
+      "reference": "Numbers 6:24-26",
+      "translation": "King James Version",
+      "sha256": "7b75383020ac053f1aed4ff17a9de5585665049be5ecfa2b523f5a2f1675685d",
+      "file": "verse-352.mp3"
+    },
+    {
+      "index": 353,
+      "reference": "1 Corinthians 10:13",
+      "translation": "King James Version",
+      "sha256": "37a38aa92cbfa8e05862e29aa828546e6bfaf16c0cfd03e0f998daf9fc4940c5",
+      "file": "verse-353.mp3"
+    },
+    {
+      "index": 354,
+      "reference": "Proverbs 27:17",
+      "translation": "King James Version",
+      "sha256": "51c00a805f106071bc10afb3571e321368d1a8ce12477cef81274dabe559297b",
+      "file": "verse-354.mp3"
+    },
+    {
+      "index": 355,
+      "reference": "Nehemiah 8:10",
+      "translation": "King James Version",
+      "sha256": "421fde3fe7f99594dd1414592829980d19ba8a74e54fcfcf4c462add6d512e3a",
+      "file": "verse-355.mp3"
+    },
+    {
+      "index": 356,
+      "reference": "Revelation 1:8",
+      "translation": "King James Version",
+      "sha256": "da1a388bee7f67b25166843a8009241b919b6d4d56ec9151004828272aa98b75",
+      "file": "verse-356.mp3"
+    },
+    {
+      "index": 357,
+      "reference": "Psalm 1:1-2",
+      "translation": "King James Version",
+      "sha256": "6de8faa51ac0d3a5ca1cdc12eb19a0c8b24ad96328a86b7abec5061f60f302c5",
+      "file": "verse-357.mp3"
+    },
+    {
+      "index": 358,
+      "reference": "Isaiah 41:13",
+      "translation": "King James Version",
+      "sha256": "aea45c07f1093b951cd1f6267084d1e6e4a73f7ec33b1d84c891f7a8ea57ae08",
+      "file": "verse-358.mp3"
+    },
+    {
+      "index": 359,
+      "reference": "Ecclesiastes 5:19",
+      "translation": "King James Version",
+      "sha256": "00af7b508edc1017a7504f8d2509c9eda1d61fac93b40ed7b22cc367c69849c5",
+      "file": "verse-359.mp3"
+    },
+    {
+      "index": 360,
+      "reference": "Psalm 62:1",
+      "translation": "King James Version",
+      "sha256": "5e806ed71945a74ba62e858baa65da5ba5d60e4994bf7b2087d2d62c3b88a15e",
+      "file": "verse-360.mp3"
+    },
+    {
+      "index": 361,
+      "reference": "Daniel 2:20",
+      "translation": "King James Version",
+      "sha256": "2a648d6b91880825352adee237c4ab0d0e8c0cfc2fcc6be94b7636056615c57d",
+      "file": "verse-361.mp3"
+    },
+    {
+      "index": 362,
+      "reference": "Exodus 33:14",
+      "translation": "King James Version",
+      "sha256": "ebe7f5945f27f7c5160c5d88ee7976b0d726e7d4dc65e3cd7517bf3d87db600a",
+      "file": "verse-362.mp3"
+    },
+    {
+      "index": 363,
+      "reference": "Psalm 16:11",
+      "translation": "King James Version",
+      "sha256": "81c861f2bda4083bbe19dff38a2eaf0f4aae41f54014dad4e2ffc3a96c2f4870",
+      "file": "verse-363.mp3"
+    },
+    {
+      "index": 364,
+      "reference": "1 Thessalonians 5:16-18",
+      "translation": "King James Version",
+      "sha256": "3155332ef6e68f8c3f2a4d2074c9cae47aa335dd3f2ab776d63a9e0113334f59",
+      "file": "verse-364.mp3"
     }
   ]
 }
